@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 98%;
+    --foreground: 0 0% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 10%;
+
+    /* Fresh teal primary for noil health theme */
+    --primary: 175 70% 45%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 175 70% 55%;
+    
+    /* Vibrant teal for offers */
+    --success: 180 65% 45%;
+    --success-foreground: 0 0% 100%;
+    --success-glow: 180 65% 55%;
+
+    --secondary: 0 0% 96%;
+    --secondary-foreground: 0 0% 10%;
+
+    --muted: 220 13% 91%;
+    --muted-foreground: 215 16% 47%;
+
+    --accent: 45 93% 58%;
+    --accent-foreground: 0 0% 10%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 15 85% 55%;
+
+    --radius: 1rem;
+
+    /* Custom gradients and effects */
+    --gradient-primary: linear-gradient(135deg, hsl(175 70% 45%), hsl(180 75% 55%));
+    --gradient-success: linear-gradient(135deg, hsl(180 65% 45%), hsl(190 70% 55%));
+    --gradient-radial: radial-gradient(circle at center, hsl(175 70% 55% / 0.2), transparent 70%);
+    
+    --shadow-soft: 0 2px 8px hsl(0 0% 0% / 0.06);
+    --shadow-medium: 0 4px 16px hsl(0 0% 0% / 0.08);
+    --shadow-glow-success: 0 8px 24px hsl(180 65% 45% / 0.3);
+    --shadow-glow-primary: 0 8px 24px hsl(175 70% 45% / 0.3);
+    --shadow-nav: 0 -8px 24px hsl(0 0% 0% / 0.12);
+    
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  /* Hide scrollbar globally while keeping scroll functionality */
+  * {
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none; /* IE and Edge */
+  }
+  
+  *::-webkit-scrollbar {
+    display: none; /* Chrome, Safari, Opera */
+  }
+}
